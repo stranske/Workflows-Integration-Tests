@@ -8,7 +8,7 @@ click==8.5.1
     # via black
 colorama==0.4.6 ; sys_platform == 'win32'
     # via pytest
-coverage==7.17.4
+coverage==7.18.0
     # via
     #   workflows-integration (pyproject.toml)
     #   pytest-cov
