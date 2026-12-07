@@ -21,3 +21,11 @@ repository. It is intended to validate compatibility from an external consumer p
 
 The placeholder string `stranske/Workflows/.github/workflows/reusable-10-ci-python.yml@main` inside the template files is replaced with your provided
 workflow reference when rendering.
+
+## GitHub Actions dependency updates
+
+Renovate handles routine updates outside `.github/workflows/agents-*.yml`.
+Changes to those protected workflows, including action pin updates, should be
+proposed separately and reviewed through Agents Guard and CODEOWNERS.
+Dependabot version-update PRs are disabled for GitHub Actions; this does not
+disable Dependabot security updates.

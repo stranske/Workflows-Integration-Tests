@@ -2,5 +2,17 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>stranske/Workflows//renovate-presets/fleet"
+  ],
+  "packageRules": [
+    {
+      "description": "Protected agents workflows require a maintainer-reviewed change, not routine bot updates.",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchFileNames": [
+        "/^\\.github\\/workflows\\/agents-[^/]*\\.yml$/"
+      ],
+      "enabled": false
+    }
   ]
 }
