@@ -9,5 +9,5 @@ updates:
       prefix: "ci"
     labels:
       - dependencies
-      - github-actions
-    open-pull-requests-limit: 5
+    # Renovate owns routine updates. Keep Dependabot security updates available.
+    open-pull-requests-limit: 0
