@@ -47,7 +47,7 @@ pytest-cov==7.1.0
     # via workflows-integration (pyproject.toml)
 pytokens==0.4.1
     # via black
-ruff==0.17.6
+ruff==0.17.7
     # via workflows-integration (pyproject.toml)
 typing-extensions==4.16.0
     # via mypy
